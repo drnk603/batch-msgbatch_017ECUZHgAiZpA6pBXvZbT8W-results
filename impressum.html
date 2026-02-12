@@ -1,4 +1,70 @@
 <!DOCTYPE html><html lang="lv"><head>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://domain.com/#org",
+      "name": "domain",
+      "url": "https://domain.com",
+      "email": "accounts@domain.com",
+      "telephone": "+371 6 8904787",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Skanste City, Skanstes iela 50, Floor 9, Office 709, LV-1013 Rīga"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "accounts@domain.com",
+        "telephone": "+371 6 8904787"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://domain.com/#website",
+      "url": "https://domain.com",
+      "name": "domain",
+      "publisher": {
+        "@id": "https://domain.com/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://domain.com/impressum.html#webpage",
+      "url": "https://domain.com/impressum.html",
+      "name": "Impressum - Juridiskā informācija | domain",
+      "isPartOf": {
+        "@id": "https://domain.com/#website"
+      },
+      "about": {
+        "@id": "https://domain.com/#org"
+      },
+      "inLanguage": "lv",
+      "description": "Juridiskā informācija un uzņēmuma rekvizīti - domain. Pilnīga informācija par mūsu uzņēmumu saskaņā ar Latvijas likumdošanas prasībām."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://domain.com/impressum.html#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://domain.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Impressum.Html",
+          "item": "https://domain.com/impressum.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Juridiskā informācija un uzņēmuma rekvizīti - domain. Pilnīga informācija par mūsu uzņēmumu saskaņā ar Latvijas likumdošanas prasībām.">
@@ -11,28 +77,34 @@
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
- </head>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="./header-footer.css">
+<link rel="stylesheet" href="./consent.css">
+<script src="./consent.js"></script>
+</head>
  <body>
-  <header class="l-header">
-   <nav class="navbar navbar-expand-lg sticky-top bg-white border-bottom" aria-label="Galvenā navigācija">
-    <div class="container">
-     <a class="navbar-brand" href="/"> 
-      <svg width="150" height="40" viewBox="0 0 150 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="AutoDrošība">
-       <rect width="150" height="40" rx="4" fill="var(--color-primary)"></rect> <text x="75" y="26" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">AutoDrošība</text>
-      </svg> 
-     </a>
-     <button class="c-nav__toggle navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Pārslēgt navigāciju"><span class="navbar-toggler-icon"></span></button>
-     <div class="collapse navbar-collapse" id="mainNav">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-       <li class="nav-item"><a class="nav-link" href="/" aria-current="page">Sākums</a></li>
-       <li class="nav-item"><a class="nav-link" href="about.html">Par mums</a></li>
-       <li class="nav-item"><a class="nav-link" href="services.html">Pakalpojumi</a></li>
-       <li class="nav-item"><a class="nav-link" href="contact.html">Kontakti</a></li>
+<header class="dr-header" data-dr-variant="v1">
+  <div class="dr-header-inner">
+    <a class="dr-logo" href="./index.html" aria-label="domain">domain</a>
+
+    <nav class="dr-nav" aria-label="Primary navigation">
+      <ul class="dr-nav-list">
+        <li class="dr-nav-item"><a class="dr-nav-link" href="./index.html">Home</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./about.html">About</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./contact.html">Contact</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./services.html">Services</a></li>
       </ul>
-     </div>
-    </div>
-   </nav>
-  </header>
+    </nav>
+
+    <button class="dr-burger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="dr-mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<nav class="dr-mobile-menu" id="dr-mobile-menu" aria-label="Mobile navigation">
+  <ul class="dr-mobile-nav-list">
+    <li class="dr-nav-item"><a class="dr-nav-link" href="./index.html">Home</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./about.html">About</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./contact.html">Contact</a></li><li class="dr-nav-item"><a class="dr-nav-link" href="./services.html">Services</a></li>
+  </ul>
+</nav>
+
   <main>
    <section class="py-4 py-md-5 bg-light">
     <div class="container">
@@ -87,7 +159,7 @@
           </div>
           <div class="col-12">
            <p class="mb-2"><strong>Juridiskā adrese:</strong></p>
-           <p class="mb-3">{address}</p>
+           <p class="mb-3">Skanste City, Skanstes iela 50, Floor 9, Office 709, LV-1013 Rīga</p>
           </div>
          </div>
         </div>
@@ -121,11 +193,11 @@
          <div class="row g-3">
           <div class="col-12">
            <p class="mb-2"><strong>Tālrunis:</strong></p>
-           <p class="mb-3"><a href="tel:{telephone}" class="text-decoration-none">{telephone}</a></p>
+           <p class="mb-3"><a href="tel:+371 6 8904787" class="text-decoration-none">+371 6 8904787</a></p>
           </div>
           <div class="col-12">
            <p class="mb-2"><strong>E-pasts:</strong></p>
-           <p class="mb-3"><a href="mailto:info@domain.com" class="text-decoration-none">info@domain.com</a></p>
+           <p class="mb-3"><a href="mailto:accounts@domain.com" class="text-decoration-none">accounts@domain.com</a></p>
           </div>
           <div class="col-12">
            <p class="mb-2"><strong>Tīmekļa vietne:</strong></p>
@@ -173,7 +245,7 @@
           </div>
           <div class="col-12">
            <p class="mb-2"><strong>E-pasts:</strong></p>
-           <p class="mb-0"><a href="mailto:info@domain.com" class="text-decoration-none">info@domain.com</a></p>
+           <p class="mb-0"><a href="mailto:accounts@domain.com" class="text-decoration-none">accounts@domain.com</a></p>
           </div>
          </div>
         </div>
@@ -216,52 +288,60 @@
     </div>
    </section>
   </main>
-  <footer class="l-footer bg-dark text-white py-4 py-md-5">
-   <div class="container">
-    <div class="row g-4">
-     <div class="col-12 col-md-6 col-lg-3">
-      <h3 class="h5 fw-bold mb-3">AutoDrošība</h3>
-      <p class="mb-3">Jūsu uzticamais partneris auto apdrošināšanā Latvijā. Mēs piedāvājam labākās cenas un servisu jau vairāk nekā 10 gadus.</p>
-      <p class="mb-1"><strong>Adrese:</strong> {address}</p>
-      <p class="mb-1"><strong>Tālrunis:</strong> {telephone}</p>
-      <p class="mb-0"><strong>E-pasts:</strong> info@domain.com</p>
-     </div>
-     <div class="col-12 col-md-6 col-lg-3">
-      <h3 class="h5 fw-bold mb-3">Navigācija</h3>
-      <ul class="list-unstyled">
-       <li class="mb-2"><a href="/" class="text-white text-decoration-none">Sākums</a></li>
-       <li class="mb-2"><a href="about.html" class="text-white text-decoration-none">Par mums</a></li>
-       <li class="mb-2"><a href="services.html" class="text-white text-decoration-none">Pakalpojumi</a></li>
-       <li class="mb-2"><a href="contact.html" class="text-white text-decoration-none">Kontakti</a></li>
-      </ul>
-     </div>
-     <div class="col-12 col-md-6 col-lg-3">
-      <h3 class="h5 fw-bold mb-3">Juridiskā informācija</h3>
-      <ul class="list-unstyled">
-       <li class="mb-2"><a href="privacy.html" class="text-white text-decoration-none">Privātuma politika</a></li>
-       <li class="mb-2"><a href="terms_and_conditions.html" class="text-white text-decoration-none">Noteikumi un nosacījumi</a></li>
-       <li class="mb-2"><a href="terms_of_services.html" class="text-white text-decoration-none">Pakalpojumu noteikumi</a></li>
-       <li class="mb-2"><a href="cookie_policy.html" class="text-white text-decoration-none">Sīkdatņu politika</a></li>
-       <li class="mb-2"><a href="gdpr-rights.html" class="text-white text-decoration-none">GDPR tiesības</a></li>
-       <li class="mb-2"><a href="impressum.html" class="text-white text-decoration-none">Impressum</a></li>
-      </ul>
-     </div>
-     <div class="col-12 col-md-6 col-lg-3">
-      <h3 class="h5 fw-bold mb-3">Darba laiks</h3>
-      <p class="mb-2">Pirmdiena - Piektdiena: 9:00 - 18:00</p>
-      <p class="mb-2">Sestdiena: 10:00 - 15:00</p>
-      <p class="mb-3">Svētdiena: Slēgts</p>
-      <p class="mb-0">Ārkārtas gadījumos: 24/7</p>
-     </div>
+  <footer class="dr-footer" aria-label="Vietnes kājene">
+  <div class="dr-footer-inner">
+    <div class="dr-footer-brand-block">
+      <div class="dr-footer-logo">AutoDrošība</div>
+      <p class="dr-footer-description">Droša un uzticama pieredze ar domain tiešsaistē.</p>
     </div>
-    <hr class="my-4 bg-white opacity-25">
-    <div class="row">
-     <div class="col-12 text-center">
-      <p class="mb-0">© 2025 AutoDrošība. Visas tiesības aizsargātas.</p>
-     </div>
+    <div class="dr-footer-grid">
+      <nav class="dr-footer-col" aria-label="Galvenā navigācija">
+        <h2 class="dr-footer-heading">Navigācija</h2>
+        <ul class="dr-footer-nav-list">
+          <li><a href="./index.html" class="dr-footer-link">Home</a></li>
+          <li><a href="./about.html" class="dr-footer-link">About</a></li>
+          <li><a href="./contact.html" class="dr-footer-link">Contact</a></li>
+          <li><a href="./services.html" class="dr-footer-link">Services</a></li>
+        </ul>
+      </nav>
+      <section class="dr-footer-col" aria-label="Juridiskā informācija">
+        <h2 class="dr-footer-heading">Juridiskā informācija</h2>
+        <ul class="dr-footer-legal-list">
+          <li><a href="./privacy.html" class="dr-footer-link">Privacy Policy</a></li>
+          <li><a href="./terms_of_services.html" class="dr-footer-link">Terms of Service</a></li>
+          <li><a href="./terms_and_conditions.html" class="dr-footer-link">Terms and Conditions</a></li>
+          <li><a href="./cookie_policy.html" class="dr-footer-link">Cookie Policy</a></li>
+          <li><a href="./gdpr-rights.html" class="dr-footer-link">GDPR Rights</a></li>
+          <li><a href="./impressum.html" class="dr-footer-link">Impressum</a></li>
+        </ul>
+      </section>
+      <section class="dr-footer-col" aria-label="Kontaktinformācija">
+        <h2 class="dr-footer-heading">Kontakti</h2>
+        <div class="dr-footer-contact">
+          <p class="dr-footer-contact-item"><span class="dr-footer-contact-label">Adrese:</span> Skanste City, Skanstes iela 50, Floor 9, Office 709, LV-1013 Rīga</p>
+          <p class="dr-footer-contact-item"><span class="dr-footer-contact-label">Tālrunis:</span> <a href="tel:+371 6 8904787" class="dr-footer-link">+371 6 8904787</a></p>
+          <p class="dr-footer-contact-item"><span class="dr-footer-contact-label">E-pasts:</span> <a href="mailto:accounts@domain.com" class="dr-footer-link">accounts@domain.com</a></p>
+        </div>
+      </section>
     </div>
-   </div>
-  </footer>
-  <script src="script.js" defer=""></script>
+    <div class="dr-footer-bottom">
+      <p class="dr-footer-disclaimer">Šī vietne ir paredzēta vispārīgai informācijai un neuzņemas atbildību par iespējamiem neprecizitāšu vai izmaiņu riskiem. Pakalpojumus nodrošina domain, un visa saziņa notiek caur domēnu domain.com.</p>
+      <p class="dr-footer-meta"><span class="dr-year"></span> © domain. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+  
  
+  
+  
+
+<script src="script.js" defer=""></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+if (typeof AOS !== "undefined" && !window.__AOS_INITIALIZED__) {
+  AOS.init({ once: true, duration: 700, easing: "ease-out-cubic" });
+  window.__AOS_INITIALIZED__ = true;
+}
+</script>
+<script src="./header-footer.js"></script>
 </body></html>

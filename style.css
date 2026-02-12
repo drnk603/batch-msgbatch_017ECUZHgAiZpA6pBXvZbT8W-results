@@ -981,7 +981,6 @@ li {
   transition: transform var(--transition-std), box-shadow var(--transition-std);
   display: flex;
   flex-direction: column;
-  height: 100%;
   overflow: hidden;
   border: 0;
 }
